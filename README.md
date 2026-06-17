@@ -1,2 +1,2 @@
 # college
- this is my ft repository.
+ this is my first repository.
